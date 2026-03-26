@@ -1,0 +1,88 @@
+﻿
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6; 
+    padding: 40px 20px;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+
+.left-column, .right-column {
+    flex: 1 1 calc(50% - 15px);
+    display: flex;
+    flex-direction: column;
+}
+
+.left-column {
+    gap: 20px; 
+}
+
+.card {
+    padding: 25px; 
+    
+}
+
+    .card h2 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        font-size: 0.95rem;
+        color: #949494;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+.more {
+    color: #4ed3c4; 
+    text-decoration: none; 
+    font-size: 0.95rem;
+    
+    border-bottom: 2px solid #4ed3c4; 
+    padding-bottom: 2px; 
+    display: inline-block; 
+}
+
+
+.right-column {
+    gap: 20px;
+}
+
+.stock-photo {
+    width: 80%; 
+    height: auto;
+    
+}
+
+.contact-block {
+    margin-top: 10px;
+}
+
+.call-label {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.phone-number {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #000;
+}
+
+
